@@ -1,0 +1,82 @@
+/* commonn tags */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    padding: 20px 20px;
+}
+/* cars section */
+.cars-wrapper{
+    display: flex !important;
+     width: 70%;
+     margin-top: 150px;
+     margin-left: 150px;
+     
+}
+
+.cars-wrapper>div:nth-child(1){
+    background-color: hsl(31, 77%, 52%);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+.cars-wrapper>div:nth-child(2){
+    background-color: hsl(184, 100%, 22%);
+}
+.cars-wrapper>div:nth-child(3){
+    background-color: hsl(179, 100%, 13%);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.cars-wrapper img{
+    background-color:transparent;
+}
+
+
+
+.cars-wrapper div{
+    padding: 30px;
+   
+}
+.cars-wrapper div h1{
+    padding: 20px 0px;
+    color: white;
+}
+.cars-wrapper div p{
+    max-width: 70%;
+    color: white;
+    padding: 20px 0px;
+    
+    line-height: 20px;
+}
+.cars-wrapper div button{
+    padding: 10px 20px;
+    margin-top: 80px;
+    background-color: transparent;
+    border-radius: 30px;
+    color: white;
+    border-color: white;
+}
+@media (max-width:900px){
+    .cars-wrapper{
+        flex-direction: column;
+        width: 50%;
+    }
+    .cars-wrapper>div:nth-child(1){
+    background-color: hsl(31, 77%, 52%);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius:0px ;
+}
+ 
+.cars-wrapper>div:nth-child(3){
+    background-color: hsl(179, 100%, 13%);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+        border-top-right-radius: 0px;
+
+}
+    
+}
+
+
